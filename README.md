@@ -2,9 +2,9 @@
 
 # Hi, I'm Ho Kim 👋
 
-CS Student · Network Security & Quantum Technology
+Network Security & Quantum Technology
 
-Network Security Researcher | Patching hostapd for PQC integration | OpenWrt contributor
+Researcher @ Qsimplus | Patching hostapd for PQC integration | OpenWrt contributor
 
 ---
 
@@ -12,16 +12,21 @@ Network Security Researcher | Patching hostapd for PQC integration | OpenWrt con
 
 **Languages** : 
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
+![C++17](https://img.shields.io/badge/C++17-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat&logo=gnubash&logoColor=white)
 
 **Environment** : 
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=flat&logo=ubuntu&logoColor=white)
+![Rocky Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=flat&logo=rockylinux&logoColor=white)
 ![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat&logo=fedora&logoColor=white)
 ![OpenWrt](https://img.shields.io/badge/OpenWrt-00B5E2?style=flat&logo=openwrt&logoColor=white)
 
-**Tools** : 
+**Tools & Libraries** : 
+![OpenSSL](https://img.shields.io/badge/OpenSSL-721412?style=flat&logo=openssl&logoColor=white)
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
+![REST API](https://img.shields.io/badge/REST_API-009688?style=flat&logo=fastapi&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat&logo=github&logoColor=white)
 ![Wireshark](https://img.shields.io/badge/Wireshark-1679A7?style=flat&logo=wireshark&logoColor=white)
@@ -29,17 +34,11 @@ Network Security Researcher | Patching hostapd for PQC integration | OpenWrt con
 
 ---
 
-**🌱 Currently Learning**
+**🔬 Research & Development**
 
-![C++17](https://img.shields.io/badge/C++17-00599C?style=flat&logo=cplusplus&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_API-009688?style=flat&logo=fastapi&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
-![Rocky Linux](https://img.shields.io/badge/Rocky_Linux-10B981?style=flat&logo=rockylinux&logoColor=white)
-
-
-
-![PQC](https://img.shields.io/badge/PQC-Post--Quantum_Cryptography-3C096C?style=flat)
-![QKMS](https://img.shields.io/badge/QKMS-Quantum_Key_Management_System-7B2CBF?style=flat)
+![PQC & QKD](https://img.shields.io/badge/Hybrid_Security-PQC_%26_QKD_Integration-3C096C?style=flat)
+![QKMS](https://img.shields.io/badge/QKMS-Quantum_Key_Management_System-5A189A?style=flat)
+![KCMVP](https://img.shields.io/badge/KCMVP-Cryptographic_Module_Development-183153?style=flat)
 
 ---
 
@@ -56,10 +55,18 @@ Network Security Researcher | Patching hostapd for PQC integration | OpenWrt con
   <tbody>
     <tr>
       <td align="left" valign="middle">
-        <img src="https://github.com/21HoKim/21HoKim/blob/main/qsim_logo.png" height="18" valign="middle">
-        <img src="https://img.shields.io/badge/KQIC_5th_Quantum_Internship-5A189A?style=flat&logo=physics&logoColor=white" height="20" valign="middle">
+        <img src="https://github.com/21HoKim/21HoKim/blob/main/qsim_logo.png?raw=true" height="18" valign="middle">
+        <img src="https://img.shields.io/badge/Qsimplus-3C096C?style=flat" height="20" valign="middle">
       </td>
       <td align="center" valign="middle"><code>2026 - Present</code></td>
+      <td align="left" valign="middle">Researcher (Network Team) at <a href="https://www.qsimplus.com/">Qsimplus</a></td>
+    </tr>
+    <tr>
+      <td align="left" valign="middle">
+        <img src="https://github.com/21HoKim/21HoKim/blob/main/qsim_logo.png?raw=true" height="18" valign="middle">
+        <img src="https://img.shields.io/badge/KQIC_5th_Quantum_Internship-5A189A?style=flat&logo=physics&logoColor=white" height="20" valign="middle">
+      </td>
+      <td align="center" valign="middle"><code>2026</code></td>
       <td align="left" valign="middle">Network Team Intern at <a href="https://www.qsimplus.com/">Qsimplus</a></td>
     </tr>
     <tr>
