@@ -4,7 +4,7 @@
 
 Network Security & Quantum Technology
 
-Researcher @ Qsimplus | Patching hostapd for PQC integration | OpenWrt contributor
+Researcher @ Qsimplus
 
 ---
 
