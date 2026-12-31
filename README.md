@@ -2,7 +2,7 @@
 
 # Hi, I'm Ho Kim 👋
 
-Network Security & Quantum Technology
+Researcher | SW & Network Engineer | Open Source Contributor
 
 **🛠 Tech Stack**
 
